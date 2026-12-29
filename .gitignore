@@ -1,0 +1,11 @@
+__pycache__/
+*.egg-info/
+.venv/
+.*_cache/
+build/
+dist/
+
+# Documentation Cegid (non redistribuable) et vrais fichiers d'écritures : jamais dans le dépôt.
+*.pdf
+*.txt
+*.csv

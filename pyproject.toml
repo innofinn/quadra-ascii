@@ -1,0 +1,49 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "quadra-ascii"
+dynamic = ["version"]
+description = "Lire, manipuler et générer les fichiers ASCII d'import de Quadra Comptabilité (Cegid)"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Laurent Bertaux" }, { name = "Innofinn" }]
+requires-python = ">=3.10"
+keywords = ["quadra", "quadracompta", "quadratus", "cegid", "comptabilité", "ascii", "accounting"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Natural Language :: French",
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business :: Financial :: Accounting",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Repository = "https://github.com/innofinn/quadra-ascii"
+Changelog = "https://github.com/innofinn/quadra-ascii/blob/main/CHANGELOG.md"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.8", "mypy>=1.13"]
+
+[tool.hatch.version]
+path = "src/quadra_ascii/__init__.py"
+
+[tool.hatch.build.targets.sdist]
+# Liste explicite : rien d'autre (PDF, fichiers d'écritures…) ne doit partir sur PyPI.
+only-include = ["src", "tests", "README.md", "LICENSE", "CHANGELOG.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+
+[tool.mypy]
+files = ["src"]
+strict = true
