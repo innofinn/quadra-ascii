@@ -12,7 +12,8 @@ objet**, puis refait l'éclatement à l'écriture.
 ## Niveau de confiance
 
 Version bêta. Le format est utilisé en production depuis plus d'un an par les outils dont cette bibliothèque est
-issue. La bibliothèque en est une réécriture, vérifiée sur des fichiers réels.
+issue. La bibliothèque en est une réécriture, vérifiée sur des fichiers réels. L'import dans Quadra des fichiers
+qu'elle génère est en cours de validation avec un service comptable ; la version 1.0 suivra cette validation.
 
 | Enregistrements | Confiance | Vérifié sur |
 |---|---|---|
